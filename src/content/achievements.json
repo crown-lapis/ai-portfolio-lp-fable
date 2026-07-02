@@ -1,0 +1,93 @@
+[
+  {
+    "id": "achievement-001",
+    "title": "AIを活用したYouTube台本制作",
+    "summary": "ChatGPTやClaudeを活用し、YouTube台本制作の構成・本文作成・リライトを効率化。",
+    "result": "副業案件として継続的に制作を経験。",
+    "tools": ["ChatGPT", "Claude"],
+    "category": "ライティング",
+    "date": "2026",
+    "image": "",
+    "url": "",
+    "isPublic": true,
+    "order": 1
+  },
+  {
+    "id": "achievement-002",
+    "title": "AI活用による作業時間短縮",
+    "summary": "文章作成・構成づくり・リサーチにAIを組み込み、日々の作業フローを見直し。",
+    "result": "台本や記事の制作時間を大幅に短縮。",
+    "tools": ["ChatGPT", "Claude", "Perplexity"],
+    "category": "業務効率化",
+    "date": "2026",
+    "image": "",
+    "url": "",
+    "isPublic": true,
+    "order": 2
+  },
+  {
+    "id": "achievement-003",
+    "title": "note販売実績",
+    "summary": "AI活用ノウハウをnoteにまとめ、無料部分と有料部分を設計した販売用コンテンツを制作。",
+    "result": "有料noteの企画・執筆・販売を経験。",
+    "tools": ["ChatGPT", "Claude", "note"],
+    "category": "コンテンツ販売",
+    "date": "2026",
+    "image": "",
+    "url": "",
+    "isPublic": true,
+    "order": 3
+  },
+  {
+    "id": "achievement-004",
+    "title": "GPTs / プロンプトを使った制作フロー構築",
+    "summary": "台本制作や文章作成の手順をGPTsとプロンプトに落とし込み、再現性のある制作フローを構築。",
+    "result": "作業の属人化を減らし、安定した品質で制作できる体制に。",
+    "tools": ["ChatGPT", "GPTs"],
+    "category": "仕組み化",
+    "date": "2026",
+    "image": "",
+    "url": "",
+    "isPublic": true,
+    "order": 4
+  },
+  {
+    "id": "achievement-005",
+    "title": "Threads / noteの発信導線設計",
+    "summary": "Threadsでの日々の発信からnote・LINEへつながる導線を設計し、実際に運用。",
+    "result": "発信テーマの一貫性を保ちながらフォロー・反応を獲得。",
+    "tools": ["Threads", "note"],
+    "category": "発信設計",
+    "date": "2026",
+    "image": "",
+    "url": "",
+    "isPublic": true,
+    "order": 5
+  },
+  {
+    "id": "achievement-006",
+    "title": "Obsidianを使った知識整理",
+    "summary": "AIとの対話ログや学習メモをObsidianに集約し、検索・再利用しやすい形で管理。",
+    "result": "発信ネタや制作素材をすぐ取り出せる「第二の脳」を構築。",
+    "tools": ["Obsidian"],
+    "category": "知識管理",
+    "date": "2026",
+    "image": "",
+    "url": "",
+    "isPublic": true,
+    "order": 6
+  },
+  {
+    "id": "achievement-007",
+    "title": "Codex / Claude Codeを活用したサイト・ツール設計補助",
+    "summary": "要件定義書の作成からAIコーディングツールへの指示まで、サイトや業務ツールの制作を実践。",
+    "result": "ポートフォリオサイトや管理ツールを自作・公開。",
+    "tools": ["Codex", "Claude Code"],
+    "category": "制作・設計",
+    "date": "2026",
+    "image": "",
+    "url": "",
+    "isPublic": true,
+    "order": 7
+  }
+]

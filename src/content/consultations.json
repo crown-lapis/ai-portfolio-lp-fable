@@ -1,0 +1,44 @@
+[
+  {
+    "id": "consultation-001",
+    "text": "ChatGPTを触ったことはあるけれど、仕事に使えていない",
+    "isPublic": true,
+    "order": 1
+  },
+  {
+    "id": "consultation-002",
+    "text": "文章作成や資料作成を時短したい",
+    "isPublic": true,
+    "order": 2
+  },
+  {
+    "id": "consultation-003",
+    "text": "自分の業務のどこにAIを使えるか整理したい",
+    "isPublic": true,
+    "order": 3
+  },
+  {
+    "id": "consultation-004",
+    "text": "noteやThreadsの発信導線を整えたい",
+    "isPublic": true,
+    "order": 4
+  },
+  {
+    "id": "consultation-005",
+    "text": "自分のスキルを講座やサービスにまとめたい",
+    "isPublic": true,
+    "order": 5
+  },
+  {
+    "id": "consultation-006",
+    "text": "Obsidianで情報管理を始めたい",
+    "isPublic": true,
+    "order": 6
+  },
+  {
+    "id": "consultation-007",
+    "text": "AI初心者向けの勉強会や講座を依頼したい",
+    "isPublic": true,
+    "order": 7
+  }
+]

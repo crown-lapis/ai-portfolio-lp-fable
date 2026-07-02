@@ -1,0 +1,30 @@
+[
+  {
+    "id": "badge-001",
+    "label": "AI活用開始3ヶ月で副業月10万円達成",
+    "emphasis": "月10万円",
+    "isPublic": true,
+    "order": 1
+  },
+  {
+    "id": "badge-002",
+    "label": "YouTube台本制作経験あり",
+    "emphasis": "",
+    "isPublic": true,
+    "order": 2
+  },
+  {
+    "id": "badge-003",
+    "label": "note販売実績あり",
+    "emphasis": "",
+    "isPublic": true,
+    "order": 3
+  },
+  {
+    "id": "badge-004",
+    "label": "ChatGPT / Claude / Codex活用",
+    "emphasis": "",
+    "isPublic": true,
+    "order": 4
+  }
+]

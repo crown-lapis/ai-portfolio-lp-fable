@@ -1,0 +1,152 @@
+[
+  {
+    "id": "skill-001",
+    "category": "AI活用サポート",
+    "title": "ChatGPT活用",
+    "description": "文章作成、要約、構成作成、業務整理などにChatGPTを活用する支援。",
+    "level": "実践中",
+    "tools": ["ChatGPT"],
+    "isPublic": true,
+    "order": 1
+  },
+  {
+    "id": "skill-002",
+    "category": "AI活用サポート",
+    "title": "Claude活用",
+    "description": "長文の執筆・リライト・要件定義書づくりなど、Claudeの得意分野を活かした活用支援。",
+    "level": "実践中",
+    "tools": ["Claude"],
+    "isPublic": true,
+    "order": 2
+  },
+  {
+    "id": "skill-003",
+    "category": "AI活用サポート",
+    "title": "GPTs・プロンプト設計",
+    "description": "繰り返し使う作業をGPTsやプロンプトに落とし込み、誰でも同じ品質で使える形に設計。",
+    "level": "実践中",
+    "tools": ["ChatGPT", "GPTs"],
+    "isPublic": true,
+    "order": 3
+  },
+  {
+    "id": "skill-004",
+    "category": "AI活用サポート",
+    "title": "AIを使った業務棚卸し",
+    "description": "日々の業務を分解し、どこにAIを使えるかを一緒に整理。初心者の方にもわかりやすく伴走します。",
+    "level": "実践中",
+    "tools": ["ChatGPT", "Claude"],
+    "isPublic": true,
+    "order": 4
+  },
+  {
+    "id": "skill-005",
+    "category": "AI活用サポート",
+    "title": "AIリサーチ活用",
+    "description": "Perplexity・Feloなどを使った下調べ・情報収集の効率化。",
+    "level": "実践中",
+    "tools": ["Perplexity", "Felo"],
+    "isPublic": true,
+    "order": 5
+  },
+  {
+    "id": "skill-006",
+    "category": "ライティング・コンテンツ制作",
+    "title": "YouTube台本作成",
+    "description": "構成づくりから本文執筆・リライトまで、AIを組み合わせた台本制作。",
+    "level": "実践中",
+    "tools": ["ChatGPT", "Claude"],
+    "isPublic": true,
+    "order": 6
+  },
+  {
+    "id": "skill-007",
+    "category": "ライティング・コンテンツ制作",
+    "title": "note構成・執筆",
+    "description": "無料部分と有料部分の設計を含めた、販売用noteの構成・執筆。",
+    "level": "実践中",
+    "tools": ["note", "ChatGPT"],
+    "isPublic": true,
+    "order": 7
+  },
+  {
+    "id": "skill-008",
+    "category": "ライティング・コンテンツ制作",
+    "title": "SNS投稿案・セールスライティング",
+    "description": "SNS投稿案の作成、セールスライティング、既存文章のリライト。",
+    "level": "実践中",
+    "tools": ["ChatGPT", "Claude"],
+    "isPublic": true,
+    "order": 8
+  },
+  {
+    "id": "skill-009",
+    "category": "発信・導線設計",
+    "title": "Threads投稿設計",
+    "description": "テーマ設計から投稿づくりまで、継続できるThreads運用の設計。",
+    "level": "実践中",
+    "tools": ["Threads"],
+    "isPublic": true,
+    "order": 9
+  },
+  {
+    "id": "skill-010",
+    "category": "発信・導線設計",
+    "title": "note販売・LINE登録導線",
+    "description": "発信からnote販売・LINE登録へつながる導線の設計。無料特典の設計も含む。",
+    "level": "実践中",
+    "tools": ["note", "LINE"],
+    "isPublic": true,
+    "order": 10
+  },
+  {
+    "id": "skill-011",
+    "category": "発信・導線設計",
+    "title": "LP構成・相談導線設計",
+    "description": "1ページLPの構成づくりと、問い合わせ・相談につながる導線の設計。",
+    "level": "実践中",
+    "tools": [],
+    "isPublic": true,
+    "order": 11
+  },
+  {
+    "id": "skill-012",
+    "category": "情報整理・ナレッジ管理",
+    "title": "Obsidian活用",
+    "description": "メモ整理、AI活用ログの蓄積、情報の構造化。「第二の脳」づくりのサポート。",
+    "level": "実践中",
+    "tools": ["Obsidian"],
+    "isPublic": true,
+    "order": 12
+  },
+  {
+    "id": "skill-013",
+    "category": "制作・設計",
+    "title": "1ページLP・ポートフォリオ設計",
+    "description": "自己紹介・サービス紹介のための1ページLPやポートフォリオの構成設計。",
+    "level": "実践中",
+    "tools": ["Next.js", "Tailwind CSS"],
+    "isPublic": true,
+    "order": 13
+  },
+  {
+    "id": "skill-014",
+    "category": "制作・設計",
+    "title": "Canva図解・講座スライド構成",
+    "description": "発信や講座で使う図解・スライドの構成づくり。",
+    "level": "実践中",
+    "tools": ["Canva"],
+    "isPublic": true,
+    "order": 14
+  },
+  {
+    "id": "skill-015",
+    "category": "制作・設計",
+    "title": "AIコーディング用の要件定義",
+    "description": "CodexやClaude Codeに渡す要件定義書・プロンプトの作成。「作りたいもの」を言語化して形にします。",
+    "level": "実践中",
+    "tools": ["Codex", "Claude Code"],
+    "isPublic": true,
+    "order": 15
+  }
+]

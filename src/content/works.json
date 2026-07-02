@@ -1,0 +1,80 @@
+[
+  {
+    "id": "work-001",
+    "title": "AI活用YouTube台本制作",
+    "slug": "ai-youtube-script",
+    "type": "YouTube台本",
+    "summary": "AIを活用して構成作成・本文作成・リライトを行った台本制作事例。",
+    "role": "構成作成、本文作成、リライト",
+    "tools": ["ChatGPT", "Claude"],
+    "image": "",
+    "url": "",
+    "isPublic": true,
+    "order": 1
+  },
+  {
+    "id": "work-002",
+    "title": "AI活用ノウハウのnote記事",
+    "slug": "ai-note-article",
+    "type": "note記事",
+    "summary": "タスク分解からAIへの頼み方までをまとめた、初心者向けの有料note記事。",
+    "role": "企画、構成、執筆、販売設計",
+    "tools": ["ChatGPT", "Claude", "note"],
+    "image": "",
+    "url": "",
+    "isPublic": true,
+    "order": 2
+  },
+  {
+    "id": "work-003",
+    "title": "AI活用相談への導線設計",
+    "slug": "ai-funnel-design",
+    "type": "導線設計",
+    "summary": "Threadsでの発信からnote・LINEへつなげる、AI活用相談の導線設計事例。",
+    "role": "発信テーマ設計、導線設計、LP構成",
+    "tools": ["Threads", "note", "LINE"],
+    "image": "",
+    "url": "",
+    "isPublic": true,
+    "order": 3
+  },
+  {
+    "id": "work-004",
+    "title": "台本制作サポートGPTsの設計",
+    "slug": "script-gpts",
+    "type": "GPTs設計",
+    "summary": "YouTube台本の構成づくりを支援するGPTsの設計・プロンプト作成事例。",
+    "role": "要件整理、プロンプト設計、検証",
+    "tools": ["ChatGPT", "GPTs"],
+    "image": "",
+    "url": "",
+    "isPublic": true,
+    "order": 4
+  },
+  {
+    "id": "work-005",
+    "title": "Obsidian知識管理テンプレート",
+    "slug": "obsidian-template",
+    "type": "Obsidianテンプレート",
+    "summary": "AIとの対話ログや学習メモを整理するためのObsidianテンプレート制作事例。",
+    "role": "構造設計、テンプレート作成",
+    "tools": ["Obsidian"],
+    "image": "",
+    "url": "",
+    "isPublic": true,
+    "order": 5
+  },
+  {
+    "id": "work-006",
+    "title": "AIコーディング用の要件定義書",
+    "slug": "requirements-doc",
+    "type": "要件定義書",
+    "summary": "CodexやClaude Codeに渡すための、サイト・ツール制作用の要件定義書作成事例。このサイト自体もその一つです。",
+    "role": "要件整理、ドキュメント作成",
+    "tools": ["Claude Code", "Codex"],
+    "image": "",
+    "url": "",
+    "isPublic": true,
+    "order": 6
+  }
+]

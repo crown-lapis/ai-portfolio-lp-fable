@@ -1,0 +1,52 @@
+[
+  {
+    "id": "certification-001",
+    "title": "AI活用関連学習",
+    "issuer": "自主学習 / 実践",
+    "acquiredDate": "2023〜現在",
+    "description": "ChatGPT、Claude、Gemini、Perplexityなどを使った文章作成・リサーチ・業務効率化を約3年間実践。",
+    "category": "AI活用",
+    "isPublic": true,
+    "order": 1
+  },
+  {
+    "id": "certification-002",
+    "title": "セールスライティング学習",
+    "issuer": "講座受講 / 実践",
+    "acquiredDate": "2025〜",
+    "description": "PASONA・PREP・AIDAなどの型を学び、note・LP・SNS発信で実践。",
+    "category": "ライティング",
+    "isPublic": true,
+    "order": 2
+  },
+  {
+    "id": "certification-003",
+    "title": "講座構築・コンテンツ販売学習",
+    "issuer": "講座受講 / 実践",
+    "acquiredDate": "2025〜",
+    "description": "知識やスキルを講座・商品にまとめる方法を学習し、有料noteの企画・販売で実践。",
+    "category": "講座構築",
+    "isPublic": true,
+    "order": 3
+  },
+  {
+    "id": "certification-004",
+    "title": "Web・LP制作関連学習",
+    "issuer": "自主学習 / 実践",
+    "acquiredDate": "2026〜",
+    "description": "Next.js・Tailwind CSSを使ったLP制作を、AIコーディングツールと組み合わせて実践。",
+    "category": "Web制作",
+    "isPublic": true,
+    "order": 4
+  },
+  {
+    "id": "certification-005",
+    "title": "マーケティングツール活用学習",
+    "issuer": "実務経験",
+    "acquiredDate": "〜現在",
+    "description": "地域の小規模事業者向けに、SNS・LINE・UTAGEなどを使った集客サポートを経験。",
+    "category": "マーケティング",
+    "isPublic": true,
+    "order": 5
+  }
+]
