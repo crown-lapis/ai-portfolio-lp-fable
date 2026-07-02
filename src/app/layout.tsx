@@ -16,7 +16,7 @@ const shippori = Shippori_Mincho_B1({
   display: "swap",
 });
 
-const siteUrl = "https://example.com"; // デプロイ後に本番URLへ変更してください
+const siteUrl = "https://ai-portfolio-lp-fable.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
